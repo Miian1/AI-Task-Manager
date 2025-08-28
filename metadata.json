@@ -1,0 +1,5 @@
+{
+  "name": "AI Task Manager",
+  "description": "A clean, modern, and responsive AI-powered task manager dashboard with dark/light mode, Kanban board, and AI-driven task assistance for categorization, summaries, and deadline suggestions.",
+  "requestFramePermissions": []
+}
